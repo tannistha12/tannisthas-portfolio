@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Tannistha" }],
   viewport: "width=device-width, initial-scale=1.0",
   openGraph: {
-    title: "Tannistha | Creative Developer & ML Engineer",
+    title: "Tannistha | Computer Science Engineer",
     description: "A premium retro-futuristic synthwave portfolio built using Next.js, React Three Fiber, Framer Motion, and Web Audio synthesizers.",
     type: "website",
     locale: "en_US",
