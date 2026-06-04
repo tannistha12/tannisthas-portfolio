@@ -91,7 +91,7 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
               VIEW WORKS
             </button>
 
-            <a href="/resume.pdf"
+            <a href="/Resume2.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 py-3 font-mono text-xs font-bold tracking-widest flex items-center gap-2 hover:text-[#ff7b00] transition-all interactive-cursor"
