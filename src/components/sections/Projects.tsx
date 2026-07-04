@@ -197,7 +197,7 @@ export default function Projects() {
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.9, y: 40 }}
               transition={{ type: "spring", damping: 22 }}
-              className={`w-full max-w-xl glass-panel p-0 border-4 bg-black relative overflow-hidden retro-shadow-dark ${selectedProject.color.split(" ")[0]}`}
+              className={`w-full max-w-xl h-[80vh] glass-panel p-0 border-4 bg-black relative overflow-hidden retro-shadow-dark flex flex-col ${selectedProject.color.split(" ")[0]}`}
             >
 
               {/* Top Banner visual block */}
@@ -219,7 +219,7 @@ export default function Projects() {
               </div>
 
               {/* Details Body */}
-              <div className="p-6 space-y-6">
+              <div className="flex-1 overflow-y-auto p-6 space-y-6 scrollbar-thin scrollbar-thumb-[#00f5d4]/50 scrollbar-track-transparent">
                 <div>
                   <span className="font-mono text-[10px] tracking-widest font-extrabold text-[#9d4edd] block mb-1">
                     {selectedProject.category}
@@ -229,7 +229,7 @@ export default function Projects() {
                   </h3>
                 </div>
 
-                <p className="text-xs md:text-sm text-muted/95 leading-relaxed font-sans">
+                <p className="text-xs md:text-sm text-muted/95 leading-relaxed font-sans whitespace-pre-line">
                   {selectedProject.longDescription}
                 </p>
 
