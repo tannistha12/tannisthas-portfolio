@@ -22,6 +22,18 @@ export default function Projects() {
 
   const projectsList: Project[] = [
     {
+      title: "HydraFlow",
+      category: "UTILITY TOOL",
+      image: "linear-gradient(135deg, #3b82f6 0%, #964cff 100%)",
+      description: "A simple and user-friendly browser extension to help remind you to drink water and stay hydrated.",
+      longDescription: "HydraFlow - A Browser Extension for Hydration\n\nWhat started as a personal project to build a Chrome extension turned into HydraFlow, a lightweight hydration reminder tool. The extension runs in the background, sending system notifications at user-defined intervals to remind users to drink water.\n\nKey Highlights:\n- Built with Manifest V3 (latest extension standard)\n- Uses Chrome Alarms API for background scheduling\n- Chrome Storage API for persistent user settings\n- Clean, dark-themed UI with minimal design\n- One-click testing and interval customization\n\nTechnical Stack:\n- JavaScript (ES6+)\n- Chrome Extensions APIs\n- HTML5 & CSS3\n- Chrome Storage API\n\nThis project taught me about browser extension architecture, service workers, and creating a smooth user experience with limited UI space.",
+      tags: ["HTML", "CSS", "JavaScript", "Manifest V3"],
+      github: "https://github.com/tannistha12/HydraFlow",
+      demo: "",
+      color: "border-[#3b82f6] text-[#3b82f6]",
+      shadowClass: "retro-shadow-blue"
+    },
+    {
       title: "Jarvis-AI",
       category: "ARTIFICIAL INTELLIGENCE",
       image: "linear-gradient(135deg, #00f5d4 0%, #00b4d8 100%)",
