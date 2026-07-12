@@ -66,7 +66,7 @@ export default function Strengths() {
                     S_{idx + 1}
                   </span>
                   <div>
-                    <h4 className="font-display font-bold text-sm md:text-base text-white dark:text-[#fdfaf2] mb-1">
+                    <h4 className="font-display font-bold text-sm md:text-base text-[#fdfaf2] mb-1">
                       {item.title}
                     </h4>
                   </div>
@@ -97,7 +97,7 @@ export default function Strengths() {
                     W_{idx + 1}
                   </span>
                   <div>
-                    <h4 className="font-display font-bold text-sm md:text-base text-white dark:text-[#fdfaf2] mb-1">
+                    <h4 className="font-display font-bold text-sm md:text-base text-[#fdfaf2] mb-1">
                       {item.title}
                     </h4>
 

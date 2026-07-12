@@ -61,21 +61,18 @@
 }
 
 :root {
-  --background: #fdfaf2;
-  --foreground: #100c18;
-  --card-bg: rgba(253, 250, 242, 0.7);
-  --card-border: rgba(16, 12, 24, 0.15);
-  --selection-bg: #ff007f;
-  --selection-color: #ffffff;
-}
-
-[data-theme="dark"] {
   --background: #0b090f;
   --foreground: #fdfaf2;
   --card-bg: rgba(16, 12, 24, 0.7);
   --card-border: rgba(253, 250, 242, 0.1);
   --selection-bg: #00f5d4;
   --selection-color: #100c18;
+}
+
+html {
+  color-scheme: dark;
+  background-color: var(--background);
+  color: var(--foreground);
 }
 
 body {
@@ -182,12 +179,6 @@ body {
   -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 70%);
 }
 
-[data-theme="light"] .cyber-grid-bg {
-  background-image: 
-    linear-gradient(to right, rgba(157, 78, 221, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(157, 78, 221, 0.05) 1px, transparent 1px);
-}
-
 /* Glassmorphism utility */
 .glass-panel {
   background: var(--card-bg);
@@ -202,11 +193,6 @@ body {
   border-bottom: 1px solid rgba(253, 250, 242, 0.08);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-}
-
-[data-theme="light"] .glass-navbar {
-  background: rgba(253, 250, 242, 0.7);
-  border-bottom: 1px solid rgba(16, 12, 24, 0.08);
 }
 
 /* Neon glow texts & shadows */
@@ -265,9 +251,6 @@ body {
   font-family: 'Space Mono', monospace;
   outline: none;
   transition: all 0.3s ease;
-}
-[data-theme="dark"] .retro-input {
-  background: rgba(253, 250, 242, 0.05);
 }
 .retro-input:focus {
   border-color: #ff007f;

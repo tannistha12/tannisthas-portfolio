@@ -122,7 +122,7 @@ export default function Experience() {
                   <span>PROCESS_{idx + 1}.EXE - {item.company}</span>
                 </div>
 
-                <h3 className="font-display font-extrabold text-base md:text-lg mb-1 tracking-wide text-white dark:text-[#fdfaf2]">
+                <h3 className="font-display font-extrabold text-base md:text-lg mb-1 tracking-wide text-[#fdfaf2]">
                   {item.role}
                 </h3>
 

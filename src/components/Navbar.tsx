@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTheme } from "@/hooks/useTheme";
 import AudioSynth from "./AudioSynth";
-import { Moon, Sun, Monitor, Cpu, Sparkles } from "lucide-react";
+import { Monitor, Cpu } from "lucide-react";
 import { motion } from "framer-motion";
 
 interface NavbarProps {
@@ -11,7 +11,7 @@ interface NavbarProps {
 }
 
 export default function Navbar({ onOpenTerminal }: NavbarProps) {
-  const { theme, toggleTheme, crtEnabled, toggleCrt } = useTheme();
+  const { crtEnabled, toggleCrt } = useTheme();
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("hero");
 
@@ -86,7 +86,7 @@ export default function Navbar({ onOpenTerminal }: NavbarProps) {
             <span className="font-display text-xs md:text-sm font-extrabold tracking-wider group-hover:text-[#ff007f] transition-colors">
               TANNISTHA
             </span>
-            <span className="font-mono text-[9px] text-[#9d4edd] dark:text-[#00f5d4] tracking-widest leading-none">
+            <span className="font-mono text-[9px] text-[#00f5d4] tracking-widest leading-none">
             </span>
           </div>
         </div>

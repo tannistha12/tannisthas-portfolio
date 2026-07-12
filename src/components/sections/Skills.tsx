@@ -87,7 +87,7 @@ export default function Skills() {
               key={idx}
               onClick={() => setActiveTab(idx)}
               className={`flex items-center gap-2 px-4 py-2.5 rounded font-mono text-xs font-bold border-2 transition-all duration-300 interactive-cursor ${activeTab === idx
-                ? `bg-current bg-[#100c18] dark:bg-[#fdfaf2] text-[#ff007f] shadow-[4px_4px_0px_currentColor] translate-x-[-2px] translate-y-[-2px]`
+                ? `bg-[#100c18] text-[#ff007f] shadow-[4px_4px_0px_currentColor] translate-x-[-2px] translate-y-[-2px]`
                 : "bg-transparent text-muted hover:border-muted hover:text-white"
                 }`}
               style={{
@@ -112,7 +112,7 @@ export default function Skills() {
                 style={{ color: categories[activeTab].color.split(" ")[1] }}
               >
                 <div className="flex justify-between items-center font-mono text-sm">
-                  <span className="font-bold tracking-wide uppercase text-white dark:text-[#fdfaf2]">{skill.name}</span>
+                    <span className="font-bold tracking-wide uppercase text-[#fdfaf2]">{skill.name}</span>
                   <span className="font-extrabold">{skill.level}%</span>
                 </div>
 
