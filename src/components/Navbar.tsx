@@ -31,7 +31,7 @@ export default function Navbar({ onOpenTerminal }: NavbarProps) {
       setScrolled(window.scrollY > 40);
 
       // Section tracker for active status
-      const sections = ["hero", "about", "skills", "experience", "projects", "contact"];
+      const sections = ["hero", "about", "skills", "experience", "projects", "certificates", "contact"];
       const currentScroll = window.scrollY + 120;
 
       for (const section of sections) {
@@ -54,7 +54,7 @@ export default function Navbar({ onOpenTerminal }: NavbarProps) {
   const scrollTo = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
-      const offsetTop = element.offsetTop - 80;
+      const offsetTop = element.offsetTop - 120; // match scroll detection offset
       window.scrollTo({
         top: offsetTop,
         behavior: "smooth"
@@ -100,7 +100,7 @@ export default function Navbar({ onOpenTerminal }: NavbarProps) {
             return (
               <button
                 key={item.id}
-                onClick={() => scrollTo(item.id)}
+                onClick={() => { setActiveSection(item.id); scrollTo(item.id); }}
                 className={`relative px-2 py-1 transition-all duration-300 hover:text-[#ff007f] interactive-cursor tracking-wider ${isActive ? "text-[#ff007f] font-bold" : "text-muted"
                   }`}
               >
