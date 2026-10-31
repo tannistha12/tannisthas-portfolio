@@ -7,6 +7,7 @@ import Experience from "@/components/sections/Experience";
 import Strengths from "@/components/sections/Strengths";
 import Projects from "@/components/sections/Projects";
 import Contact from "@/components/sections/Contact";
+import Certificates from "@/components/sections/Certificates";
 
 export default function Home() {
   const handleOpenTerminal = () => {
@@ -35,7 +36,10 @@ export default function Home() {
       {/* 6. High-end Works archive with modal details overlay */}
       <Projects />
 
-      {/* 7. Fully validated retro contact pipeline */}
+      {/* 7. High-end Certificates archive with modal details overlay */}
+      <Certificates />
+
+      {/* 8. Fully validated retro contact pipeline */}
       <Contact />
     </div>
   );

@@ -124,7 +124,7 @@ export default function Contact() {
         {/* Header */}
         <div className="flex flex-col mb-16 items-center">
           <span className="font-mono text-xs font-bold tracking-widest text-[#ff007f] uppercase text-neon-pink">
-            // 06. TRANSMISSION NODE
+            // 07. TRANSMISSION NODE
           </span>
           <h2 className="text-3xl md:text-5xl font-display font-extrabold tracking-tight mt-2 flex items-center gap-3">
             ESTABLISH CONNECTION <span className="w-12 h-1 bg-[#00f5d4] block rounded" />

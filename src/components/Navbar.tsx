@@ -20,7 +20,9 @@ export default function Navbar({ onOpenTerminal }: NavbarProps) {
     { id: "skills", label: "SKILLS" },
     { id: "experience", label: "GROWTH" },
     { id: "projects", label: "WORKS" },
+    { id: "certificates", label: "CERTIFICATES" },
     { id: "contact", label: "CONTACT" }
+
   ];
 
   // Track window scroll for active indicators & navbar compression
